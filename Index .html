@@ -1,0 +1,64 @@
+# rohit-birthday
+birthday wishes 
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Rohit</title><style>
+body{
+    margin:0;
+    padding:0;
+    overflow:hidden;
+    font-family:Arial,sans-serif;
+    background:linear-gradient(135deg,#ff6b6b,#ffb347,#6a5acd);
+    text-align:center;
+    color:white;
+}
+
+.container{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+}
+
+h1{
+    font-size:3em;
+    animation:glow 2s infinite;
+}
+
+p{
+    font-size:1.3em;
+}
+
+@keyframes glow{
+    0%{text-shadow:0 0 10px #fff;}
+    50%{text-shadow:0 0 30px yellow;}
+    100%{text-shadow:0 0 10px #fff;}
+}
+
+.balloon{
+    position:absolute;
+    bottom:-100px;
+    width:50px;
+    height:70px;
+    border-radius:50%;
+    animation:float 8s linear infinite;
+}
+
+@keyframes float{
+    from{transform:translateY(0);}
+    to{transform:translateY(-120vh);}
+}
+</style></head><body><div class="container">
+    <h1>🎉 Happy Birthday Rohit 🎉</h1>
+    <p>22 July 2004</p>
+    <p>May your day be filled with happiness, success and lots of smiles!</p>
+    <h2>🎂 Enjoy Your Special Day 🎂</h2>
+    <p>— From Yunish ❤️</p>
+</div><div class="balloon" style="left:10%;background:red;animation-delay:0s;"></div>
+<div class="balloon" style="left:25%;background:blue;animation-delay:2s;"></div>
+<div class="balloon" style="left:40%;background:yellow;animation-delay:1s;"></div>
+<div class="balloon" style="left:60%;background:green;animation-delay:3s;"></div>
+<div class="balloon" style="left:80%;background:pink;animation-delay:4s;"></div></body>
+  </html>
